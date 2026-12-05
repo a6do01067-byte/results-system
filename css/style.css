@@ -1,0 +1,27 @@
+body {
+  background-color: #f1f4f8;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+h1 {
+  color: #1f3a5f;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#errorBox {
+  font-weight: bold;
+  min-height: 24px;
+}
+
+#studentsBox li {
+  padding: 4px 0;
+}
+
+#reportBox {
+  line-height: 1.9;
+}
